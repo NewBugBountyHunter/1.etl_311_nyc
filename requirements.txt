@@ -1,0 +1,12 @@
+certifi==2025.8.3
+charset-normalizer==3.4.3
+colorama==0.4.6
+idna==3.10
+kagglehub==0.3.13
+packaging==25.0
+py4j==0.10.9.9
+pyspark==4.0.0
+PyYAML==6.0.2
+requests==2.32.5
+tqdm==4.67.1
+urllib3==2.5.0
